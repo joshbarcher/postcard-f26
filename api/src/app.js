@@ -34,6 +34,8 @@ export function createApp({ store = createMemoryStore() } = {}) {
 		}
 	});
 
+	const foo = 123;
+
 	// What this build is and where it thinks its data lives. The deck uses it to
 	// show, from outside, that an image did not change when its configuration
 	// did -- same tag, different answer here.
