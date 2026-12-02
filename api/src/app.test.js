@@ -5,7 +5,6 @@ import { createMemoryStore } from './store.js';
 
 /**
  * The routes, driven through a real Express app with no port bound.
- * 
  * A fresh store per test: sharing one would make the suite order-dependent, and
  * an order-dependent suite fails in CI on a machine that happens to schedule
  * differently.
