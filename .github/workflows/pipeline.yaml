@@ -37,5 +37,5 @@ jobs:
                 gcloud run deploy postcard-api \
                 --image $IMAGE:$GITHUB_SHA \
                 --region us-west1 \
-                --allow-unauthenticated
+                --allow-unauthenticated \
                 --set-env-vars APP_VERSION=$GITHUB_SHA
