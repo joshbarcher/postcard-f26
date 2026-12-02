@@ -20,6 +20,7 @@ export function createApp({ store = createMemoryStore() } = {}) {
 	// Two, not one, because a cluster asks two different questions.
 	// Liveness: "is this process wedged and in need of a restart?"
 	// Readiness: "should traffic be sent here yet?"
+    
 	// One endpoint answering both is why a rolling update serves 502s for a few
 	// seconds -- a container is alive long before it can reach its database.
 
